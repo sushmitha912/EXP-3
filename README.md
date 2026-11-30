@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 3 – STAIRCASE WIRING
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** | Sushmitha S| **Reg. No.:** |26018220 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | 30-11-2026| **Batch / Section:** |260DJ153 |
 
 ---
 
@@ -57,10 +57,10 @@ To control the status of the given lamp by using two-way switches.
 
 | S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
 |:---:|:---:|:---:|:---:|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
+| 1 |ON |ON |ON |
+| 2 |ON |OFF |OFF |
+| 3 |OFF |ON |OFF |
+| 4 |OFF |OFF |ON |
 
 ## B. CROSS CONNECTION
 
@@ -76,10 +76,10 @@ To control the status of the given lamp by using two-way switches.
 
 | S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
 |:---:|:---:|:---:|:---:|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
+| 1 |ON |ON |OFF |
+| 2 |ON |OFF |ON|
+| 3 |OFF |ON |ON |
+| 4 |OFF |OFF |OFF |
 
 ## SIMULATION USING PROTEUS
 
@@ -87,13 +87,13 @@ Build both the direct and cross connection circuits in Proteus using an AC sourc
 
 ### A. Direct connection – simulation
 
-*[ Paste the Proteus direct connection simulation screenshot here ]*
+<img width="1502" height="773" alt="Screenshot 2026-11-20 153036" src="https://github.com/user-attachments/assets/f655b718-e9d7-4d75-b7c1-40060e60de50" />
+
 
 **Figure 3:** Proteus simulation – direct connection
 
 ### B. Cross connection – simulation
 
-*[ Paste the Proteus cross connection simulation screenshot here ]*
 
 **Figure 4:** Proteus simulation – cross connection
 
