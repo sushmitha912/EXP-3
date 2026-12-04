@@ -56,10 +56,10 @@ To control the status of the given lamp by using two-way switches.
 
 | S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
 |:---:|:---:|:---:|:---:|
-| 1 |ON |ON |ON |
-| 2 |ON |OFF |OFF |
-| 3 |OFF |ON |OFF |
-| 4 |OFF |OFF |ON |
+| 1 |OFF |OFF |ON |
+| 2 |OFF |ON |OFF |
+| 3 |ON |OFF |OFF |
+| 4 |ON |ON |ON |
 
 ## B. CROSS CONNECTION
 
@@ -76,10 +76,10 @@ To control the status of the given lamp by using two-way switches.
 
 | S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
 |:---:|:---:|:---:|:---:|
-| 1 |ON |ON |OFF |
-| 2 |ON |OFF |ON|
-| 3 |OFF |ON |ON |
-| 4 |OFF |OFF |OFF |
+| 1 |OFF |OFF|OFF |
+| 2 |OFF |ON |ON|
+| 3 |ON |OFF |ON |
+| 4 |ON |ON |OFF |
 
 ## SIMULATION USING PROTEUS
 
@@ -87,14 +87,16 @@ Build both the direct and cross connection circuits in Proteus using an AC sourc
 
 ### A. Direct connection – simulation
 
-<img width="1502" height="773" alt="Screenshot 2026-11-20 153036" src="https://github.com/user-attachments/assets/f655b718-e9d7-4d75-b7c1-40060e60de50" />
+<img width="1534" height="712" alt="WhatsApp Image 2026-12-04 at 11 15 35 PM" src="https://github.com/user-attachments/assets/d55005d8-9d73-4200-8949-179715038821" />
+
 
 
 **Figure 3:** Proteus simulation – direct connection
 
 ### B. Cross connection – simulation
 
-<img width="1029" height="520" alt="WhatsApp Image 2026-11-30 at 12 03 58 PM" src="https://github.com/user-attachments/assets/a60f4407-06b6-4061-a079-60107eba38d4" />
+<img width="1600" height="835" alt="WhatsApp Image 2026-12-04 at 11 16 17 PM" src="https://github.com/user-attachments/assets/42614054-5e57-4031-83d5-dd072743bfcb" />
+
 
 **Figure 4:** Proteus simulation – cross connection
 
